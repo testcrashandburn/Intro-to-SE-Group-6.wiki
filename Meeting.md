@@ -1,4 +1,4 @@
-Welcome to the Intro-to-SE-Group-6 wiki!
+
 
 
 ### **Minutes for Sprint #2 Meeting on 2024/20/06:** 
