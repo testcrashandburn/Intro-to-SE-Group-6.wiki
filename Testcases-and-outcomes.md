@@ -1,0 +1,1 @@
+Page dedicated for github CI and manual test case reviews
