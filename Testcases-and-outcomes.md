@@ -38,7 +38,7 @@ def test_product_db():
 @pytest.mark.django_db 
 def test_transaction_db():    
      
-   # print(Product.objects.all())
+
     testuser=CustomUser.objects.create(user_type="buyer")
 
     
