@@ -1,7 +1,7 @@
 Page dedicated for github CI and manual test case reviews
 
 -----------------------------------------------------------------
-1
+1 - Testing the user database with buyer/seller distinction
 -----------------------------------------------------------------
 @pytest.mark.django_db 
 def test_user_db():    
@@ -14,7 +14,7 @@ def test_user_db():
 
 
 -----------------------------------------------------------------
-2
+2 - Testing product creation database with example product
 -----------------------------------------------------------------
 @pytest.mark.django_db 
 def test_product_db():    
@@ -33,7 +33,7 @@ def test_product_db():
 
 
 -----------------------------------------------------------------
-3
+3 Testing transaction creation database with example transaction
 -----------------------------------------------------------------
 @pytest.mark.django_db 
 def test_transaction_db():    
@@ -59,8 +59,8 @@ def test_transaction_db():
     )
 -----------------------------------------------------------------
 
-
-4
+-----------------------------------------------------------------
+4  testing the home URL
 -----------------------------------------------------------------
 @pytest.mark.django_db
 def test_index_url():
@@ -69,7 +69,8 @@ def test_index_url():
     response = index(request)
     assert response.status_code == 200
 
-5
+-----------------------------------------------------------------
+5 testing the product URL
 -----------------------------------------------------------------
 def test_product_url():
     path = "/product"
@@ -77,7 +78,8 @@ def test_product_url():
     response = HttpResponse(request)
     assert response.status_code == 200
 
-6
+-----------------------------------------------------------------
+6  Testing the admin url
 -----------------------------------------------------------------
 def test_admin_url():
     path = "/admin"
@@ -85,7 +87,8 @@ def test_admin_url():
     response = HttpResponse(request)
     assert response.status_code == 200
 
-7
+-----------------------------------------------------------------
+7 testing the signup url
 -----------------------------------------------------------------
 def test_signup_url():
     path = "/accounts/signup"
@@ -93,7 +96,8 @@ def test_signup_url():
     response = HttpResponse(request)
     assert response.status_code == 200
 
-8
+-----------------------------------------------------------------
+8 testing the login url
 -----------------------------------------------------------------
 def test_login_url():
     path= "/accounts/login/"
